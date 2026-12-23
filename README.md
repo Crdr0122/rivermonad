@@ -39,7 +39,7 @@ Current protocols: River 0.5.0
 - [X] Window pinning (Only floating)
 - [X] Directional window focus and swapping
 - [X] Xkb Keymap
-- [ ] Ext-workspace (wait for river)
+- [ ] Ext-workspace (wait for river) -> Wait for update
 - [X] Cursor shape
 - [X] Multimonitor focus other outputs
   - [ ] Use pointer_enter_output event rather than calculating windows when river publishes the event 

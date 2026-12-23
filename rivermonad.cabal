@@ -64,10 +64,10 @@ executable rivermonad
     Handlers.RiverWM
     Handlers.Seat
     Handlers.Window
+    Handlers.WlrOutput
     Handlers.WlSeat
     Handlers.XkbBindings
     Handlers.XkbConfig
-    Handlers.WlrOutput
     IPC
     Layout
     Layouts.Basic
@@ -90,7 +90,7 @@ executable rivermonad
   build-depends:
     aeson,
     async,
-    base ^>=4.20.2.0,
+    base >=4.20 && <5,
     bimap,
     bytestring,
     containers,
@@ -105,7 +105,7 @@ executable rivermonad
     text,
     unix,
     unordered-containers,
-    waywire
+    waywire,
 
   -- Directories containing source files.
   hs-source-dirs:

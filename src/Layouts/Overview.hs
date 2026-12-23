@@ -8,7 +8,6 @@ module Layouts.Overview (
 
 import Control.Monad (msum)
 import Data.Sequence as S
-import Data.Typeable
 
 import Types
 
@@ -67,5 +66,5 @@ instance Layout OverviewLayout where
       Nothing -> Nothing
       Just newInner -> Just o{childLayout = newInner}
 
-data ToggleOverview = ToggleOverview deriving (Typeable)
+data ToggleOverview = ToggleOverview
 instance Message ToggleOverview

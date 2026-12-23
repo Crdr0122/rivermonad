@@ -18,7 +18,6 @@ module Layouts.Basic (
 
 import Control.Monad (msum)
 import Data.Sequence as S
-import Data.Typeable
 
 import Types
 
@@ -336,7 +335,7 @@ instance Layout ChooseLayout where
                   rest = Prelude.drop 1 after
                in Just $ c{layoutOptions = before ++ (newInner : rest)}
 
-data PassInner = PassInner SomeMessage deriving (Typeable)
+data PassInner = PassInner SomeMessage
 instance Message PassInner
-data FirstLayout = FirstLayout deriving (Typeable)
+data FirstLayout = FirstLayout
 instance Message FirstLayout

@@ -163,10 +163,10 @@ data SomeMessage = forall m. (Message m) => SomeMessage m
 fromMessage :: (Message m) => SomeMessage -> Maybe m
 fromMessage (SomeMessage m) = cast m
 
-data IncMasterFrac = IncMasterFrac Double deriving (Typeable)
-data IncMasterN = IncMasterN Int deriving (Typeable)
-data SetMasterFrac = SetMasterFrac Double deriving (Typeable)
-data NextLayout = NextLayout deriving (Typeable)
+data IncMasterFrac = IncMasterFrac Double 
+data IncMasterN = IncMasterN Int 
+data SetMasterFrac = SetMasterFrac Double 
+data NextLayout = NextLayout 
 instance Message NextLayout
 instance Message IncMasterFrac
 instance Message IncMasterN

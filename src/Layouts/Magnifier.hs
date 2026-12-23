@@ -11,7 +11,6 @@ module Layouts.Magnifier (
 
 import Control.Monad (msum)
 import Data.Sequence as S
-import Data.Typeable
 import Types
 
 magnifier :: Double -> SomeLayout -> SomeLayout
@@ -68,5 +67,5 @@ instance Layout MagnifierLayout where
    where
     res = applySomeLayout (childLayout l) focused total ws
 
-data ToggleMagnifier = ToggleMagnifier deriving (Typeable)
+data ToggleMagnifier = ToggleMagnifier
 instance Message ToggleMagnifier
